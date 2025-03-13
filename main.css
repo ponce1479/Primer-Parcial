@@ -1,0 +1,19 @@
+/*{
+.padding;0;
+margin;0;
+box-sizing:0;                    
+}*/
+
+.card{
+  border:10px solid purple;
+  margin-top: 25px;
+  margin-bottom:25px;
+  margin-right:25px;
+  margin:25px 50px;
+  padding:25px 30px;
+  border-radius: 12px;
+}
+
+.card:hover{
+    background-color: green;
+}
